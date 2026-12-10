@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">mocX&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 180, Total Commits  : 2218, Total PRs: 167, Total Issues: 16, Contributed to (last year): 11</desc>
+        <desc id="descId">Total Stars Earned: 180, Total Commits  : 2234, Total PRs: 167, Total Issues: 16, Contributed to (last year): 11</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 75.85977152187401;
+        stroke-dashoffset: 75.76047283433302;
       }
     }
   
